@@ -1,0 +1,259 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Crowbar",
+      "classification": "progression"
+    },
+    {
+      "id": 2,
+      "name": "9mm Pistol",
+      "classification": "useful"
+    },
+    {
+      "id": 3,
+      "name": ".357 Magnum",
+      "classification": "useful"
+    },
+    {
+      "id": 4,
+      "name": "Submachine Gun",
+      "classification": "useful"
+    },
+    {
+      "id": 5,
+      "name": "Shotgun",
+      "classification": "useful"
+    },
+    {
+      "id": 6,
+      "name": "Crossbow",
+      "classification": "useful"
+    },
+    {
+      "id": 7,
+      "name": "Hivehand",
+      "classification": "useful"
+    },
+    {
+      "id": 8,
+      "name": "RPG",
+      "classification": "progression"
+    },
+    {
+      "id": 9,
+      "name": "Tau Cannon",
+      "classification": "useful"
+    },
+    {
+      "id": 10,
+      "name": "Gluon Gun",
+      "classification": "useful"
+    },
+    {
+      "id": 11,
+      "name": "Grenade",
+      "classification": "useful"
+    },
+    {
+      "id": 12,
+      "name": "Laser Trip Mine",
+      "classification": "useful"
+    },
+    {
+      "id": 13,
+      "name": "Satchel Charge",
+      "classification": "useful"
+    },
+    {
+      "id": 14,
+      "name": "Snarks",
+      "classification": "useful"
+    },
+    {
+      "id": 15,
+      "name": ".357 Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 16,
+      "name": "Submachine Gun Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 17,
+      "name": "9mm Ammo Clip",
+      "classification": "useful"
+    },
+    {
+      "id": 18,
+      "name": "9mm Ammo Box",
+      "classification": "useful"
+    },
+    {
+      "id": 19,
+      "name": "MP5 Grenade",
+      "classification": "useful"
+    },
+    {
+      "id": 20,
+      "name": "Shotgun Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 21,
+      "name": "Crossbow Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 22,
+      "name": "Energy Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 23,
+      "name": "RPG Ammo",
+      "classification": "useful"
+    },
+    {
+      "id": 24,
+      "name": "Battery",
+      "classification": "useful"
+    },
+    {
+      "id": 25,
+      "name": "Health Kit",
+      "classification": "useful"
+    },
+    {
+      "id": 26,
+      "name": "Long Jump",
+      "classification": "progression"
+    },
+    {
+      "id": 27,
+      "name": "Soda Can",
+      "classification": "useful"
+    },
+    {
+      "id": 28,
+      "name": "Spawn Security Guard",
+      "classification": "useful"
+    },
+    {
+      "id": 29,
+      "name": "Spawn Science Team",
+      "classification": "filler"
+    },
+    {
+      "id": 30,
+      "name": "Poison Headcrab Trap",
+      "classification": "trap"
+    },
+    {
+      "id": 31,
+      "name": "Assassin Trap",
+      "classification": "trap"
+    },
+    {
+      "id": 32,
+      "name": "Tank Trap",
+      "classification": "trap"
+    },
+    {
+      "id": 33,
+      "name": "HECU Commander Trap",
+      "type": "trap"
+    },
+    {
+      "id": 34,
+      "name": "Black Mesa Inbound Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 35,
+      "name": "Anomalous Materials Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 36,
+      "name": "Unforeseen Consequences Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 37,
+      "name": "Office Complex Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 38,
+      "name": "We've Got Hostiles Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 39,
+      "name": "Blast Pit Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 40,
+      "name": "Power Up Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 41,
+      "name": "On A Rail Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 42,
+      "name": "Apprehension Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 43,
+      "name": "Residue Processing Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 44,
+      "name": "Questionable Ethics Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 45,
+      "name": "Surface Tension Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 46,
+      "name": "\"Forget About Freeman!\" Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 47,
+      "name": "Lambda Core Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 48,
+      "name": "Xen Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 49,
+      "name": "Gonarch's Lair Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 50,
+      "name": "Interloper Unlock",
+      "type": "progression"
+    },
+    {
+      "id": 51,
+      "name": "Nihilant Unlock",
+      "type": "progression"
+    }
+  ]
+}

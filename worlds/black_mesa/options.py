@@ -15,6 +15,12 @@ class Goal(Choice):
 
     display_name = "Goal"
 
+    option_xen = 0
+    option_gonarch = 1
+    option_nihilant = 2
+
+    default = 0
+
 class SkipPrologue(Toggle):
     """
     Makes it so the game starts at "Unforeseen Consequences"
@@ -35,6 +41,12 @@ class ProgressiveShotgun(Toggle):
     """
 
     display_name = "Progressive Shotgun"
+
+##################################
+#           DIFFICULTY           #
+##################################
+
+
 
 #################################
 #             TRAPS             #
