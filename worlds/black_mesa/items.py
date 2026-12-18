@@ -1,3 +1,5 @@
+from typing import Any
+
 from BaseClasses import Item, ItemClassification
 from worlds.black_mesa import BlackMesaWorld
 from worlds.black_mesa.data import ITEMS
@@ -5,8 +7,8 @@ from worlds.black_mesa.data import ITEMS
 class BlackMesaItem(Item):
     game = "Black Mesa"
 
-
 def create_items(world: BlackMesaWorld):
+    item: dict[str, Any] # giving item a type so the python interpreter doesn't scream at me
     for item in ITEMS:
         BlackMesaItem(
             item["name"],
@@ -15,7 +17,7 @@ def create_items(world: BlackMesaWorld):
             world.player
         )
 
-def name_to_item_classification(name) -> int :
+def name_to_item_classification(name) -> ItemClassification :
     match name:
         case "progression":
             return ItemClassification.progression
