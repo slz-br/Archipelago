@@ -5,7 +5,7 @@
       "end": "bm_c3a2i"
     },
     {
-      "name": "Gonarch",
+      "name": "Gonarch's Lair",
       "end": "bm_c4a2c"
     },
     {
@@ -23,7 +23,9 @@
         "bm_c0a0b",
         "bm_c0a0c"
       ],
-      "gates": []
+      "gates": [
+        "Black Mesa Inbound Unlock"
+      ]
     },
     {
       "index": 1,
@@ -33,7 +35,9 @@
         "bm_c1a0a",
         "bm_c1a0b"
       ],
-      "gates": []
+      "gates": [
+        "Anomalous Materials Unlock"
+      ]
     },
     {
       "index": 2,
@@ -46,7 +50,9 @@
         "bm_c1a1d",
         "bm_c1a1e"
       ],
-      "gates": []
+      "gates": [
+        "Unforeseen Consequences Unlock"
+      ]
     },
     {
       "index": 3,
@@ -57,7 +63,9 @@
         "bm_c1a2b",
         "bm_c1a2c"
       ],
-      "gates": []
+      "gates": [
+        "Office Complex Unlock"
+      ]
     },
     {
       "index": 4,
@@ -68,7 +76,9 @@
         "bm_c1a3b",
         "bm_c1a3c"
       ],
-      "gates": []
+      "gates": [
+        "We've Got Hostiles Unlock"
+      ]
     },
     {
       "index": 5,
@@ -81,7 +91,9 @@
         "bm_c1a4d",
         "bm_c1a4e"
       ],
-      "gates": []
+      "gates": [
+        "Blast Pit Unlock"
+      ]
     },
     {
       "index": 6,
@@ -91,7 +103,9 @@
         "bm_c2a1a",
         "bm_c2a1b"
       ],
-      "gates": []
+      "gates": [
+        "Power Up Unlock"
+      ]
     },
     {
       "index": 7,
@@ -102,7 +116,9 @@
         "bm_c2a2b",
         "bm_c2a2c"
       ],
-      "gates": []
+      "gates": [
+        "On A Rail Unlock"
+      ]
     },
     {
       "index": 8,
@@ -113,7 +129,9 @@
         "bm_c2a3b",
         "bm_c2a3c"
       ],
-      "gates": []
+      "gates": [
+        "Apprehension Unlock"
+      ]
     },
     {
       "index": 9,
@@ -124,7 +142,9 @@
         "bm_c2a4b",
         "bm_c2a4c"
       ],
-      "gates": []
+      "gates": [
+        "Residue Processing Unlock"
+      ]
     },
     {
       "index": 10,
@@ -136,7 +156,9 @@
         "bm_c2a4g",
         "bm_c2a4h"
       ],
-      "gates": []
+      "gates": [
+        "Questionable Ethics Unlock"
+      ]
     },
     {
       "index": 11,
@@ -154,6 +176,7 @@
         "bm_c2a5i"
       ],
       "gates": [
+        "Surface Tension Unlock",
         "RPG"
       ]
     },
@@ -166,7 +189,9 @@
         "bm_c3a1b",
         "bm_c3a1c"
       ],
-      "gates": []
+      "gates": [
+        "\"Forget About Freeman!\" Unlock"
+      ]
     },
     {
       "index": 13,
@@ -183,7 +208,9 @@
         "bm_c3a2h",
         "bm_c3a2i"
       ],
-      "gates": []
+      "gates": [
+        "Lambda Core Unlock"
+      ]
     },
     {
       "index": 14,
@@ -198,6 +225,7 @@
         "bm_c4a1f"
       ],
       "gates": [
+        "Xen Unlock",
         "Long Jump"
       ]
     },
@@ -210,7 +238,10 @@
         "bm_c4a2b",
         "bm_c4a2c"
       ],
-      "gates": []
+      "gates": [
+        "Long Jump",
+        "Gonarch's Lair Unlock"
+      ]
     },
     {
       "index": 16,
@@ -229,6 +260,7 @@
         "bm_c4a3d1"
       ],
       "gates": [
+        "Interloper Unlock",
         "Long Jump"
       ]
     },
@@ -240,6 +272,7 @@
         "bm_c4a4a"
       ],
       "gates": [
+        "Nihilant Unlock",
         "Long Jump"
       ]
     }

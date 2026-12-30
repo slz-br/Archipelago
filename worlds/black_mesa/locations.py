@@ -1,12 +1,26 @@
-from typing import Any
-
 from BaseClasses import Location
-from worlds.black_mesa import BlackMesaWorld
-from worlds.black_mesa.data import CHAPTERS
+from .data import CHAPTERS
 
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from . import BlackMesaWorld
+else:
+    BlackMesaWorld = object
 
 class BlackMesaLocation(Location):
     name = "Black Mesa"
+
+
+# Gets all the maps from CHAPTERS
+def get_location_name_to_id() -> dict[str, int]:
+    loc_name_to_id = {}
+    location_id = 1
+    for chapter in CHAPTERS:
+        for map in chapter["maps"]:
+            loc_name_to_id[map] = location_id
+            location_id += 1
+    return loc_name_to_id
 
 
 def create_all_locations(world: BlackMesaWorld) -> None:
@@ -25,7 +39,6 @@ def create_locations(world: BlackMesaWorld) -> None:
             raise ValueError(f"{world.options.goal} is not a valid goal")
 
     should_continue = True
-    chapter: dict[str, Any]
     for chapter in CHAPTERS:
         # If world.options.skipPrologue is enabled, don't include the locations in the first 2 chapters
         if world.options.skipPrologue and chapter in ("Black Mesa Inbound", "Anomalous Materials"):
@@ -41,3 +54,6 @@ def create_locations(world: BlackMesaWorld) -> None:
 
         if not should_continue:
             break
+
+
+LOCATION_NAME_TO_ID = get_location_name_to_id()

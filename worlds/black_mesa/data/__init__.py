@@ -10,14 +10,16 @@ def get_campaign() -> dict[str, Any]:
     data = pkgutil.get_data(__name__, CAMPAIGN_FILE)
     if data is None:
         raise FileNotFoundError(f"Couldn't find file {CAMPAIGN_FILE}")
-    return json.loads(data.decode("utf-8"))
+    campaign_json = json.loads(data.decode("utf-8"))
+    return campaign_json
 
 
 def get_items() -> dict[str, Any]:
     data = pkgutil.get_data(__name__, ITEMS_FILE)
     if data is None:
         raise FileNotFoundError(f"Couldn't find file {ITEMS_FILE}")
-    return json.loads(data.decode("utf-8"))
+    items_json = json.loads(data.decode("utf-8"))["items"]
+    return items_json
 
 
 CAMPAIGN: dict[str, Any] = get_campaign()

@@ -26,6 +26,8 @@ class SkipPrologue(Toggle):
     Makes it so the game starts at "Unforeseen Consequences"
     """
 
+    display_name = "Skip Prologue"
+
 class StartWithCrowbar(Toggle):
     """
     You will get the crowbar at the start of the game
